@@ -3,11 +3,13 @@
 This toolkit safely partitions, flashes, and reverts OnePlus X (`onyx`) between **Android** and **Windows 10 Mobile `15254.603`** via **TWRP + Fastboot**, without ever touching `p1..p26` (Bootloader, TrustZone, TWRP, `persist`, or EFS/IMEI partitions `p10..p13, p17, p18`).
 
 ## Pre-Built Flashable ROM Bundle
-If you do not want to compile UEFI and patch donor drivers yourself, download the complete self-contained Flashable ROM bundle (`~1.86 GiB`, includes `adb.exe`, legacy `fastboot.exe 37.0.0`, TWRP static helpers, and SHA256-verified pre-OOBE images):
+If you do not want to compile UEFI and patch donor drivers yourself, download the complete self-contained **bilingual (English default + Vietnamese)** Flashable ROM bundle (`~1.86 GiB`, includes `adb.exe`, legacy `fastboot.exe 37.0.0`, TWRP static helpers, and SHA256-verified pre-OOBE images):
 
 - **Download Link (Google Drive):** [OnePlusX_WP10_15254_Flashable](https://drive.google.com/drive/folders/1t1KZPXQ6wlxxuNk6PGn-g_wQD8qELxVk?usp=sharing)
 - **UEFI Daily Image (`uefi_p2_pep_daily.img` v2) & TWRP Static Helpers:** Available in [GitHub Releases (`v1.0.0`)](https://github.com/balalala2/OnePlusX-Windows10Mobile/releases)
 - **Full Step-by-Step English Guide & Troubleshooting:** [`docs/INSTALL_GUIDE.md`](../docs/INSTALL_GUIDE.md)
+
+> The root `.bat` launchers (`00_CHECK_AND_BACKUP_ANDROID.bat`, `01_INSTALL_WP10.bat`, `02_REVERT_TO_ANDROID.bat`) run in **English** by default. Optional Vietnamese launchers are included in the `Vietnamese/` subfolder of the Google Drive bundle.
 
 ## Building `tools/twrp_bins` From Source (Optional)
 ```bash

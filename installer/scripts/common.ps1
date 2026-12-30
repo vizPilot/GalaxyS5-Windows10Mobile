@@ -317,7 +317,7 @@ function Write-GptAtomicAndReload {
     Invoke-Adb -Serial $Serial -ArgsList @("push", $NewBakPath, "/tmp/g_nb.bin") | Out-Null
     Invoke-Adb -Serial $Serial -ArgsList @("push", $planFile, "/tmp/gpt.plan") | Out-Null
 
-    $res = Invoke-AdbShell -Serial $Serial -Cmd "/tmp/rawio w /dev/block/mmcblk0 /tmp/gpt.plan; echo RAWIO_RC=$?"
+    $res = Invoke-AdbShell -Serial $Serial -Cmd "/tmp/rawio w /dev/block/mmcblk0 /tmp/gpt.plan; echo RAWIO_RC=`$?"
     Write-Host "  rawio: $($res.Trim())"
     if ($res -notmatch 'GHI_KHOP 2 doan') { Write-Fail "Atomic 64-bit GPT write failed (previous GPT preserved/restored)." }
     Invoke-AdbShell -Serial $Serial -Cmd "rm -f /tmp/g_op.bin /tmp/g_ob.bin /tmp/g_np.bin /tmp/g_nb.bin /tmp/gpt.plan" | Out-Null

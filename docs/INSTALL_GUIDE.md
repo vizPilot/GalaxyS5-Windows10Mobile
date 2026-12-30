@@ -59,12 +59,15 @@ All installer and revert scripts enforce strict hardware safety protections (see
    C:\OnePlusX_WP10_15254_Flashable\
    ```
 3. Verify the folder contains:
-   - `00_CHECK_AND_BACKUP_ANDROID.bat`
-   - `01_INSTALL_WP10.bat`
-   - `02_REVERT_TO_ANDROID.bat`
+   - `00_CHECK_AND_BACKUP_ANDROID.bat` *(English — Step 0)*
+   - `01_INSTALL_WP10.bat` *(English — Step 1)*
+   - `02_REVERT_TO_ANDROID.bat` *(English — Step 2)*
+   - `README_EN.txt` & `README_VI.txt`
+   - `Vietnamese\` *(Optional Vietnamese 1-click `.bat` launchers)*
+   - `scripts\` *(English PowerShell 5.1 engine + `device_profiles\oneplus_onyx.json`)* & `scripts_vi\` *(Vietnamese engine)*
    - `images\` (`manifest.json`, `uefi_p2_pep_daily.img`, `efiesp.img.gz`, `plat.img.gz`, `dpp_base.img.gz`, `mainos_p00.nz.gz` .. `mainos_p07.nz.gz`, `data_clean.nz.gz`, `WCNSS_qcom_wlan_nv.bin`, `gpt_onyx_android_ref.bin`)
-   - `scripts\` (`common.ps1`, `00_backup.ps1`, `01_install_wp10.ps1`, `02_revert_android.ps1`)
    - `tools\` (`adb.exe`, `fastboot.exe` 37.0.0, `twrp_bins\rawio`, `block_patch`, `ntfs-3g`)
+   - `backups\` *(Empty until Step 0 creates `backups\<serial>_android_stock\`)*
 
 ---
 

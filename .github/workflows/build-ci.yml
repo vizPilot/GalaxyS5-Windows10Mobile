@@ -7,9 +7,13 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build-and-verify:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-latest
     container:
       image: ubuntu:22.04
 
