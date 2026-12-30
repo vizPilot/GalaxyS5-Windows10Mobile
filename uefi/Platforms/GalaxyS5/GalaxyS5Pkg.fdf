@@ -1,0 +1,15 @@
+[FD.MSM8974_UEFI]
+BaseAddress   = 0x00200000|gArmTokenSpaceGuid.PcdFdBaseAddress
+Size          = 0x00100000|gArmTokenSpaceGuid.PcdFdSize
+ErasePolarity = 1
+
+BlockSize     = 0x00001000
+NumBlocks     = 0x100
+
+0x00000000|0x00100000
+gArmTokenSpaceGuid.PcdFvBaseAddress|gArmTokenSpaceGuid.PcdFvSize
+FV = FVMAIN_COMPACT
+
+!include MSM8974Pkg/MSM8974Pkg.fdf
+!include MSM8974Pkg/CommonFv.fdf.inc
+!include MSM8974Pkg/CommonFdf.fdf.inc
